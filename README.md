@@ -1,6 +1,6 @@
 # Foundation Models for Speech Enhancement Leveraging Consistency Constraints & Contrast Stretching
 
-Systematic evaluation of foundation models for speech enhancement, introducing architectural adaptations to achieve state-of-the-art performance using only 10% of typical training data.
+Systematic evaluation of foundation models for speech enhancement, introducing architectural adaptations to achieve state-of-the-art performance. We evaluate the proposed architecture on two well-known Speech Enhancement benchmarks (i.e., VoiceBank-DEMAND and DNS).
 
 > [!WARNING]  
 > This repository contains research currently under peer review. Full implementation details will be released upon acceptance.
